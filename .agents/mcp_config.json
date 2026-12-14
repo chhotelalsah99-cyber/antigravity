@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "fasttrack-literature": {
+      "serverUrl": "https://literature.researchfasttrack.com/mcp"
+    }
+  }
+}
