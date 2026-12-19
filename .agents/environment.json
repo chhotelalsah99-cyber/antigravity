@@ -1,0 +1,3 @@
+{
+  "install": "uv pip install --system --break-system-packages requests numpy scipy pandas matplotlib seaborn statsmodels pint uncertainties pydoe nmrglue"
+}
